@@ -1,517 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thimuth Wettasinghe | Data Science, AI & Creative Design</title>
-    <!-- Google Fonts: Bebas Neue for display headings + Plus Jakarta Sans for crisp body text -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <!-- Immediate Zero-Flash Theme Initialization -->
-    <script>
-        (function() {
-            try {
-                var savedTheme = localStorage.getItem('thimuth_portfolio_theme');
-                if (savedTheme === 'light') {
-                    document.documentElement.setAttribute('data-theme', 'light');
-                } else {
-                    document.documentElement.setAttribute('data-theme', 'dark');
-                }
-            } catch (e) {
-                document.documentElement.setAttribute('data-theme', 'dark');
-            }
-        })();
-    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thimuth Wettasinghe teaches machines</title>
+  <meta name="description" content="Data science student in Sri Lanka. Teach a boat to steer around coral, then try my projects.">
+  <meta name="theme-color" content="#c3e7f6">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Thimuth Wettasinghe teaches machines">
+  <meta property="og:description" content="Data science student in Sri Lanka. Teach a boat to steer around coral, then try my projects.">
+  <meta property="og:url" content="https://thimuthexe.github.io/portfolio/">
+  <meta property="og:image" content="https://thimuthexe.github.io/portfolio/art/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="art/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body data-theme-init="ready">
+<body>
+  <section class="hero">
+    <canvas id="map" role="img" aria-label="A sea seen from above, made of dots, with coral reefs and a few clouds. A small neural network learns where the coral is, and a boat steers around it."></canvas>
+    <header>
+      <a class="pill link" href="index.html">Thimuth Wettasinghe</a>
+      <nav class="pill" aria-label="Main"><a class="link" href="#work">Work</a><a class="link" href="#contact">Contact</a></nav>
+    </header>
+    <div class="hero-text">
+      <h1>Thimuth<br>teaches machines.</h1>
+      <div class="teach">
+        <p>Add coral. Watch the boat learn a new way.</p>
+        <button class="btn coral" type="button" data-colour="1" aria-pressed="true">Coral</button>
+        <button class="btn sea" type="button" data-colour="0" aria-pressed="false">Deep sea</button>
+        <button class="btn" type="button" id="surprise">Surprise me</button>
+      </div>
+    </div>
+  </section>
 
-    <!-- Navigation Bar -->
-    <nav class="nav" id="navbar">
-        <div class="nav-container">
-            <!-- Animated Telecri Kinetic Orbit Logo -->
-            <a href="#hero" class="logo" aria-label="Thimuth Home">
-                <div class="logo-wrapper">
-                    <!-- Base: dark (c2.png) or bright (c2.w.png) -->
-                    <img src="assests/c2.png" alt="Logo base" class="logo-base dark-logo">
-                    <img src="assests/c2.w.png" alt="Logo base" class="logo-base light-logo">
-                    <div class="la1">
-                        <img src="assests/c3.png" alt="Logo ring" class="dark-logo">
-                        <img src="assests/c3.w.png" alt="Logo ring" class="light-logo">
-                    </div>
-                    <div class="la2">
-                        <img src="assests/c43.png" alt="Logo satellite" class="dark-logo">
-                        <img src="assests/c43.w.png" alt="Logo satellite" class="light-logo">
-                    </div>
-                </div>
-                <span class="logo-text">THIMUTH</span>
-            </a>
+  <main class="work" id="work">
+    <div class="bar">
+      <h2>Selected work</h2>
+      <p>A few highlights from more than 15 projects. More on <a href="https://github.com/ThimuthEXE" target="_blank" rel="noopener">GitHub</a> and <a href="https://www.behance.net/thimuthwettasi" target="_blank" rel="noopener">Behance</a>.</p>
+    </div>
+    <a class="tile on-ink" href="projects/orb.html">
+      <img src="art/orb.svg" alt="" width="600" height="420">
+      <h2>Project ORB</h2>
+      <p>An AI that learns who to trust</p>
+    </a>
+    <a class="tile on-white" href="projects/traffic-lights.html">
+      <img src="art/traffic-lights.svg" alt="" width="600" height="420">
+      <h2>AI traffic lights</h2>
+      <p>Signals that see the queue</p>
+    </a>
+    <a class="tile on-coral" href="projects/astra.html">
+      <img src="art/astra.svg" alt="" width="600" height="420">
+      <h2>ASTRA-1</h2>
+      <p>Survive Mars. Made for NASA Space Apps</p>
+    </a>
+    <a class="tile on-mint" href="projects/pi.html">
+      <img src="art/pi.svg" alt="" width="600" height="420">
+      <h2>Words in pi</h2>
+      <p>English, hiding in the digits</p>
+    </a>
+  </main>
 
-            <!-- Navigation Links -->
-            <div id="mainListDiv" class="main_list">
-                <ul class="navlinks">
-                    <li><a href="#hero" class="nav-link active">Home</a></li>
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#portfolio" class="nav-link">Projects</a></li>
-                    <li><a href="#services" class="nav-link">Services</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
-                </ul>
+  <div class="who">
+  <section class="about">
+    <p>Currently teaching boats to sail and tablets to run PCs.</p>
+    <p class="plain">I look for patterns in data, then turn them into things you can play with.</p>
+  </section>
+  <section class="about crew">
+    <h2><img src="art/94x.svg" alt="94X" width="340" height="144"></h2>
+    <p class="plain"><strong>I'm a co-founder of 94X,</strong> an agency I started with friends. We make websites, run events and look after social media.</p>
+  </section>
+  </div>
 
-                <!-- Social Media Bar (Integrated Links) -->
-                <div class="nav-socials">
-                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" title="GitHub">
-                        <img src="icons/github.png" alt="GitHub">
-                    </a>
-                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" title="LinkedIn">
-                        <img src="icons/linkedin.png" alt="LinkedIn">
-                    </a>
-                    <a href="https://behance.net" target="_blank" rel="noopener noreferrer" title="Behance">
-                        <img src="icons/behance.png" alt="Behance">
-                    </a>
-                    <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" title="WhatsApp">
-                        <img src="icons/whatsapp.png" alt="WhatsApp">
-                    </a>
-                </div>
-            </div>
-
-            <!-- Right Controls: Theme Toggle & Hamburger -->
-            <div class="nav-right-actions">
-                <!-- Dual Theme Switcher Button with Sun/Moon Icons -->
-                <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme between Dark and Light" title="Toggle Theme">
-                    <!-- Sun Icon (shown in dark mode to prompt switching to light) -->
-                    <svg class="theme-icon theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                    <!-- Moon Icon (shown in light mode to prompt switching to dark) -->
-                    <svg class="theme-icon theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                </button>
-
-                <!-- Hamburger Icon (Telecri Animated 3-bar to X) -->
-                <button class="navTrigger" id="navTrigger" aria-label="Toggle navigation menu" aria-expanded="false">
-                    <i></i>
-                    <i></i>
-                    <i></i>
-                </button>
-            </div>
-        </div>
+  <footer id="contact">
+    <h2>Teach me<br>something.</h2>
+    <nav aria-label="Contact">
+      <a class="link" href="mailto:thimuthexe@gmail.com">thimuthexe@gmail.com</a>
+      <a class="link" href="https://www.linkedin.com/in/thimuth-wettasinghe-766a882b0" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="link" href="https://github.com/ThimuthEXE" target="_blank" rel="noopener">GitHub</a>
+      <a class="link" href="https://www.behance.net/thimuthwettasi" target="_blank" rel="noopener">Behance</a>
     </nav>
-
-    <!-- Main Content Container -->
-    <main>
-        <!-- Hero Section -->
-        <section class="hero" id="hero">
-            <!-- Looping Background Video for Hero Section (Dark: bg.mp4, Bright: bg.w.mp4) -->
-            <div class="hero-video-container">
-                <video id="background-video" class="hero-video dark-video" autoplay loop muted playsinline poster="assests/video_poster.jpg">
-                    <source src="assests/bg.mp4" type="video/mp4">
-                </video>
-                <video id="background-video-light" class="hero-video light-video" autoplay loop muted playsinline poster="assests/video_poster.jpg">
-                    <source src="assests/bg.w.mp4" type="video/mp4">
-                </video>
-                <div class="hero-video-overlay"></div>
-            </div>
-
-            <div class="hero-container">
-                <div class="hero-content">
-                    <div class="hero-role-tag">
-                        ASPIRING DATA SCIENTIST &bull; AI ENTHUSIAST &bull; CREATIVE DESIGNER
-                    </div>
-
-                    <h1 class="hero-title">
-                        I AM <span class="thi">THIMUTH WETTASINGHE</span>
-                    </h1>
-
-                    <p class="hero-description">
-                        Data Science and Business Analytics undergraduate at General Sir John Kotelawala Defence University, passionate about exploring the intersection of artificial intelligence, data, technology, and design. Turning ideas into practical, intelligent systems and engaging digital experiences.
-                    </p>
-
-                    <!-- Interactive CTAs -->
-                    <div class="hero-actions">
-                        <a href="#portfolio" class="btn btn-primary">
-                            Explore Projects
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                        </a>
-                        <a href="#contact" class="btn btn-secondary">
-                            Get In Touch
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Hero Image Card with Interactive 3D Mesh -->
-                <div class="hero-image-wrapper">
-                    <div class="image-card" id="meshCard" data-image-dark="assests/l2.PNG" data-image-light="assests/l2.w.png">
-                        <div class="image-glow"></div>
-                        <!-- Dark version l2.PNG and Light version l2.w.png -->
-                        <img src="assests/l2.PNG" alt="Thimuth Wettasinghe" class="hero-img dark-hero-img">
-                        <img src="assests/l2.w.png" alt="Thimuth Wettasinghe" class="hero-img light-hero-img">
-                    </div>
-                </div>
-            </div>
-
-            <a href="#about" class="scroll-down-hint" aria-label="Scroll to About section">
-                <span>SCROLL</span>
-                <div class="scroll-indicator"></div>
-            </a>
-        </section>
-
-        <!-- About Section (Bento Grid) -->
-        <section class="section about-section" id="about">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-tag">// 01 &bull; BACKGROUND &amp; SKILLS</span>
-                    <h2 class="section-title">ABOUT ME</h2>
-                    <p class="section-subtitle">Bridging data-driven decision-making, machine learning, and human-centered design.</p>
-                </div>
-
-                <div class="bento-grid">
-                    <!-- Bio & Education Card -->
-                    <div class="bento-card bento-wide">
-                        <div class="card-glow"></div>
-                        <h3 class="card-title">Data Science &amp; Business Analytics Undergrad</h3>
-                        <p class="card-text">
-                            I'm an undergraduate in Data Science and Business Analytics at <strong>General Sir John Kotelawala Defence University</strong>, Sri Lanka (Faculty of Computing, Intake 42), and an alumnus of <strong>Ananda College, Colombo 10</strong>. My interests span artificial intelligence, machine learning, data-driven decision-making, and digital design.
-                        </p>
-                        <p class="card-text">
-                            I enjoy exploring how intelligent systems can address real-world challenges, particularly in business analytics and emerging technologies. I believe in continuous learning, creative problem-solving, and using technology to make a practical difference.
-                        </p>
-                        <div class="stats-row">
-                            <div class="stat-item">
-                                <span class="stat-number">KDU</span>
-                                <span class="stat-label">Faculty of Computing</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-number">AI &amp; DS</span>
-                                <span class="stat-label">Primary Focus</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-number">DESIGN</span>
-                                <span class="stat-label">Visual &amp; Branding</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Core Skills Card -->
-                    <div class="bento-card">
-                        <div class="card-glow"></div>
-                        <h3 class="card-title">Technical Skills</h3>
-                        <div class="skill-category-label">AI, Machine Learning &amp; Vision</div>
-                        <div class="skill-tags">
-                            <span class="tag">PyTorch 2.0</span>
-                            <span class="tag">Computer Vision</span>
-                            <span class="tag">YOLOv8</span>
-                            <span class="tag">Deep RL</span>
-                            <span class="tag">NetworkX (Knowledge Graphs)</span>
-                            <span class="tag">LLM Orchestration</span>
-                            <span class="tag">Statistical Modeling</span>
-                        </div>
-                        <div class="skill-category-label" style="margin-top: 1rem;">Engineering &amp; Architecture</div>
-                        <div class="skill-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">FastAPI</span>
-                            <span class="tag">Next.js &amp; TypeScript</span>
-                            <span class="tag">SQLite WAL</span>
-                            <span class="tag">AVX-512 Systems</span>
-                            <span class="tag">HTML5 &amp; Modern CSS</span>
-                            <span class="tag">Git &amp; GitHub</span>
-                        </div>
-                    </div>
-
-                    <!-- Leadership & Involvement Card -->
-                    <div class="bento-card">
-                        <div class="card-glow"></div>
-                        <h3 class="card-title">Leadership &amp; Involvement</h3>
-                        <ul class="involvement-list">
-                            <li>
-                                <strong>IEEE Student Branch &bull; KDU</strong>
-                                <span>Contributed to tech initiatives, design, and logistics (Envision 4.0, Step into Industry).</span>
-                            </li>
-                            <li>
-                                <strong>Ananda College ICT Society</strong>
-                                <span>Served as Chief Organizer coordinating technology initiatives and team communications.</span>
-                            </li>
-                            <li>
-                                <strong>IEEE Young Professionals &amp; Computer Society</strong>
-                                <span>Active engagement in technical communication, volunteering, and editorial activities.</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <!-- Volunteering Card -->
-                    <div class="bento-card">
-                        <div class="card-glow"></div>
-                        <h3 class="card-title">Volunteering &amp; Service</h3>
-                        <p class="card-text">
-                            <strong>Sri Lanka Life Saving Association (2019&ndash;2023)</strong><br>
-                            Gained practical lifesaving experience in public safety, rescue operations, and accident prevention at Mount Lavinia Beach and during Poson events in Anuradhapura.
-                        </p>
-                        <p class="card-text" style="color: var(--text-muted); font-size: 0.9rem;">
-                            Strengthened discipline, quick responsiveness in high-pressure situations, and collaborative teamwork.
-                        </p>
-                    </div>
-
-                    <!-- Research Interests Card -->
-                    <div class="bento-card">
-                        <div class="card-glow"></div>
-                        <h3 class="card-title">Research Interests</h3>
-                        <p class="card-text">
-                            Artificial intelligence, machine learning, data-driven business decisions, <strong>AI applications in motorsport</strong>, and intelligent systems that solve practical challenges to improve how people interact with the world.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects / Portfolio Section -->
-        <section class="section portfolio-section" id="portfolio">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-tag">// 02 &bull; SHOWCASE</span>
-                    <h2 class="section-title">DATA, AI &amp; DEVELOPMENT</h2>
-                    <p class="section-subtitle">A selection of technical projects, intelligent systems, and creative media builds.</p>
-                </div>
-
-                <div class="projects-grid">
-                    <!-- Project 1: AI Traffic Light Management System -->
-                    <div class="project-card">
-                        <div class="project-preview">
-                            <div class="project-overlay">
-                                <span class="project-badge">Autonomous AI &bull; Computer Vision &bull; PyTorch</span>
-                            </div>
-                            <img src="assests/Capture.PNG" alt="AI Traffic Light Management System" class="project-img">
-                        </div>
-                        <div class="project-info">
-                            <h3 class="project-title">AI-Based Traffic Light Management System (aitraffic v2.0)</h3>
-                            <p class="project-desc">
-                                An autonomous multi-modal traffic signal optimization and telemetry platform. Implements real-time YOLOv8 vehicle detection, dynamic density estimation, fuzzy-logic phase timing, and deep reinforcement learning for coordinated urban intersections.
-                            </p>
-                            <div class="project-tags">
-                                <span>PyTorch 2.0</span>
-                                <span>YOLOv8</span>
-                                <span>FastAPI</span>
-                                <span>Deep RL</span>
-                                <span>Python</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/ThimuthEXE/AI-Traffic-Light-Management-System" target="_blank" rel="noopener noreferrer" class="project-link">
-                                    View Repository
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 2: Project ORB -->
-                    <div class="project-card">
-                        <div class="project-preview">
-                            <div class="project-overlay">
-                                <span class="project-badge">Cognitive Architecture &bull; Local AI &bull; NetworkX</span>
-                            </div>
-                            <img src="assests/project_orb_preview.svg" alt="Project ORB" class="project-img">
-                        </div>
-                        <div class="project-info">
-                            <h3 class="project-title">Project ORB: Autonomous Developmental AI Companion</h3>
-                            <p class="project-desc">
-                                A 100% offline, local cognitive companion that learns developmentally without external cloud LLMs. Features an Epistemic Trust Engine (confidence weights for axioms), REM Dream Synthesis traversing NetworkX graphs for 2-hop conceptual bridges, and a Celestial Vector HUD widget.
-                            </p>
-                            <div class="project-tags">
-                                <span>Cognitive Systems</span>
-                                <span>Epistemic Trust</span>
-                                <span>NetworkX</span>
-                                <span>Local AI</span>
-                                <span>Python</span>
-                            </div>
-                            <div class="project-links">
-                                <span class="project-link" style="opacity: 0.85; cursor: default;">
-                                    Proprietary Architecture
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-                                </span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 3: Project Pi -->
-                    <div class="project-card">
-                        <div class="project-preview">
-                            <div class="project-overlay">
-                                <span class="project-badge">Computational Linguistics &bull; AVX-512 &bull; High-Performance</span>
-                            </div>
-                            <img src="assests/project_pi_preview.svg" alt="Project Pi Base-36 Discovery" class="project-img">
-                        </div>
-                        <div class="project-info">
-                            <h3 class="project-title">Project Pi: Base-36 Emergent Linguistic Studio</h3>
-                            <p class="project-desc">
-                                A hardware-accelerated computational search studio extracting English vocabulary and strictly contiguous, 0-gap phrase chains hidden in Base-36 &pi;. Integrates Alexander Yee's AVX-512 y-cruncher engine, a multi-million row SQLite WAL database, and an interactive LifeFrame zero-copy stream ticker.
-                            </p>
-                            <div class="project-tags">
-                                <span>y-cruncher</span>
-                                <span>Computational Linguistics</span>
-                                <span>SQLite WAL</span>
-                                <span>Base-36</span>
-                                <span>Python</span>
-                            </div>
-                            <div class="project-links">
-                                <span class="project-link" style="opacity: 0.85; cursor: default;">
-                                    Research Core
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
-                                </span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 4: Creative Design & Branding Portfolio -->
-                    <div class="project-card">
-                        <div class="project-preview">
-                            <div class="project-overlay">
-                                <span class="project-badge">Brand Identity &bull; Visual Storytelling &bull; Video</span>
-                            </div>
-                            <img src="assests/behance_cover.png" alt="Creative Portfolio" class="project-img">
-                        </div>
-                        <div class="project-info">
-                            <h3 class="project-title">Creative Portfolio: Digital Media &amp; Branding</h3>
-                            <p class="project-desc">
-                                Commercial design systems and visual storytelling projects, including the <em>Inoki's Beauty Zone</em> brand identity, promotional event videos, typography hierarchies, and social media campaign assets combining structured minimalism with functional clarity.
-                            </p>
-                            <div class="project-tags">
-                                <span>Brand Identity</span>
-                                <span>Graphic Design</span>
-                                <span>Typography</span>
-                                <span>Visual Storytelling</span>
-                                <span>Behance</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://behance.net" target="_blank" rel="noopener noreferrer" class="project-link">
-                                    View On Behance
-                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Services Section -->
-        <section class="section services-section" id="services">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-tag">// 03 &bull; CAPABILITIES</span>
-                    <h2 class="section-title">WHAT I DO</h2>
-                    <p class="section-subtitle">Combining analytical rigor with design thinking to solve complex problems.</p>
-                </div>
-
-                <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-number">01</div>
-                        <h3 class="service-title">Data Science &amp; Analytics</h3>
-                        <p class="service-desc">
-                            Transforming complex data into actionable business intelligence through exploratory data analysis, statistical thinking, predictive modeling, and insightful visualization.
-                        </p>
-                    </div>
-
-                    <div class="service-card">
-                        <div class="service-number">02</div>
-                        <h3 class="service-title">AI &amp; Computer Vision</h3>
-                        <p class="service-desc">
-                            Developing intelligent systems utilizing computer vision algorithms (YOLOv8), adaptive decision logic, reinforcement learning, and automated data pipelines.
-                        </p>
-                    </div>
-
-                    <div class="service-card">
-                        <div class="service-number">03</div>
-                        <h3 class="service-title">Web &amp; Interactive UI</h3>
-                        <p class="service-desc">
-                            Building clean, accessible, responsive web applications and interactive front-end experiences designed for performance, fluid motion, and intuitive ergonomics.
-                        </p>
-                    </div>
-
-                    <div class="service-card">
-                        <div class="service-number">04</div>
-                        <h3 class="service-title">Digital Media &amp; Branding</h3>
-                        <p class="service-desc">
-                            Crafting coherent visual identities, promotional video storytelling, typography hierarchies, and social media campaign assets that convey ideas clearly and boldly.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section class="section contact-section" id="contact">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-tag">// 04 &bull; GET IN TOUCH</span>
-                    <h2 class="section-title">LET'S CONNECT</h2>
-                    <p class="section-subtitle">I'm always interested in connecting with people working in data science, AI, technology, and design. Let's collaborate!</p>
-                </div>
-
-                <div class="contact-wrapper">
-                    <div class="contact-cards">
-                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-card">
-                            <div class="contact-icon-box">
-                                <img src="icons/linkedin.png" alt="LinkedIn">
-                            </div>
-                            <div class="contact-card-info">
-                                <span class="contact-label">LinkedIn</span>
-                                <span class="contact-value">Connect with me</span>
-                            </div>
-                        </a>
-
-                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-card">
-                            <div class="contact-icon-box">
-                                <img src="icons/github.png" alt="GitHub">
-                            </div>
-                            <div class="contact-card-info">
-                                <span class="contact-label">GitHub</span>
-                                <span class="contact-value">View repositories</span>
-                            </div>
-                        </a>
-
-                        <a href="https://behance.net" target="_blank" rel="noopener noreferrer" class="contact-card">
-                            <div class="contact-icon-box">
-                                <img src="icons/behance.png" alt="Behance">
-                            </div>
-                            <div class="contact-card-info">
-                                <span class="contact-label">Behance</span>
-                                <span class="contact-value">Creative design work</span>
-                            </div>
-                        </a>
-
-                        <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="contact-card">
-                            <div class="contact-icon-box">
-                                <img src="icons/whatsapp.png" alt="WhatsApp">
-                            </div>
-                            <div class="contact-card-info">
-                                <span class="contact-label">WhatsApp</span>
-                                <span class="contact-value">Direct Message</span>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-container">
-            <p>&copy; 2026 Thimuth Wettasinghe. Crafted with precision &amp; code.</p>
-            <a href="#hero" class="back-to-top" aria-label="Back to top">
-                <span>Top</span> &uarr;
-            </a>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+  </footer>
+  <script src="script.js"></script>
+  <script src="pictures.js"></script>
 </body>
 </html>

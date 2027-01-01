@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ASTRA-1 | Thimuth Wettasinghe</title>
+  <meta name="description" content="A Mars survival game made by a team for the 2026 NASA Space Apps Challenge.">
+  <meta name="theme-color" content="#10231c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ASTRA-1 | Thimuth Wettasinghe">
+  <meta property="og:description" content="A Mars survival game made by a team for the 2026 NASA Space Apps Challenge.">
+  <meta property="og:url" content="https://thimuthexe.github.io/portfolio/projects/astra.html">
+  <meta property="og:image" content="https://thimuthexe.github.io/portfolio/art/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../art/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body data-demo="power">
+  <main>
+    <section class="top on-coral">
+      <header><a class="link" href="../index.html">Thimuth</a><a class="link" href="../index.html#work">Selected work</a></header>
+      <div class="split">
+        <div>
+          <h1>Dust storm.<br>What goes off?</h1>
+          <p class="lead">Your Mars base makes 12 kW in the storm, and everything is running.</p>
+          <div class="readout">
+            <p class="big" id="load">24 kW</p>
+            <p class="status" id="status" aria-live="polite"></p>
+          </div>
+          <div class="row" role="group" aria-label="Switch equipment on or off">
+            <button class="btn" type="button" data-kw="8" data-vital="life support" aria-pressed="true">Life support, 8 kW</button>
+            <button class="btn" type="button" data-kw="4" data-vital="heating" aria-pressed="true">Heating, 4 kW</button>
+            <button class="btn" type="button" data-kw="4" aria-pressed="true">Science lab, 4 kW</button>
+            <button class="btn" type="button" data-kw="5" aria-pressed="true">Greenhouse, 5 kW</button>
+            <button class="btn" type="button" data-kw="3" aria-pressed="true">Rock cutter, 3 kW</button>
+          </div>
+        </div>
+        <svg id="power" viewBox="0 0 600 420" role="img" aria-label="One dot for each kilowatt in use. White dots are more than the base can make."></svg>
+      </div>
+    </section>
+    <section class="story">
+      <p>That's one moment from ASTRA-1, a game that trains young astronauts to keep a Mars base alive.</p>
+      <p class="made">Made with a team for the 2026 NASA Space Apps Challenge, in JavaScript.</p>
+      <a class="link" href="https://github.com/Lasath192/JAMT" target="_blank" rel="noopener">See the team's code</a>
+      <div class="shots" style="--both: 3.089">
+        <figure style="--r: 1.6">
+          <video src="../media/astra.mp4" poster="../media/astra.jpg" width="1280" height="800" muted loop playsinline preload="none" aria-label="An astronaut walking around the Mars base in ASTRA-1"></video>
+          <figcaption>Exploring the Mars base</figcaption>
+        </figure>
+        <figure style="--r: 1.489">
+          <img src="../media/astra-mission.jpg" width="1020" height="685" loading="lazy" alt="The briefing for the first mission in ASTRA-1">
+          <figcaption>Every mission starts with a briefing</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <a class="next on-mint" href="pi.html"><img src="../art/pi.svg" alt="" width="600" height="420">Next<strong>Words in pi</strong></a>
+  <footer id="contact">
+    <h2>Teach me<br>something.</h2>
+    <nav aria-label="Contact">
+      <a class="link" href="mailto:thimuthexe@gmail.com">thimuthexe@gmail.com</a>
+      <a class="link" href="https://www.linkedin.com/in/thimuth-wettasinghe-766a882b0" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="link" href="https://github.com/ThimuthEXE" target="_blank" rel="noopener">GitHub</a>
+      <a class="link" href="https://www.behance.net/thimuthwettasi" target="_blank" rel="noopener">Behance</a>
+    </nav>
+  </footer>
+  <script src="projects.js"></script>
+  <script src="../pictures.js"></script>
+</body>
+</html>

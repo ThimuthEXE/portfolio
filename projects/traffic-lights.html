@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI traffic lights | Thimuth Wettasinghe</title>
+  <meta name="description" content="Traffic signals that watch the queue and learn when to change.">
+  <meta name="theme-color" content="#10231c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI traffic lights | Thimuth Wettasinghe">
+  <meta property="og:description" content="Traffic signals that watch the queue and learn when to change.">
+  <meta property="og:url" content="https://thimuthexe.github.io/portfolio/projects/traffic-lights.html">
+  <meta property="og:image" content="https://thimuthexe.github.io/portfolio/art/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../art/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body data-demo="traffic">
+  <main>
+    <section class="top on-white">
+      <header><a class="link" href="../index.html">Thimuth</a><a class="link" href="../index.html#work">Selected work</a></header>
+      <div class="split">
+        <div>
+          <h1>Same cars. Smarter lights.</h1>
+          <p class="lead">Both junctions get identical traffic. Only one is watching the queue.</p>
+          <div class="row">
+            <button class="btn coral" type="button" id="rush">Send rush hour</button>
+            <button class="btn" type="button" id="pause">Pause</button>
+          </div>
+        </div>
+        <div class="sims">
+          <figure><canvas id="timer" role="img" aria-label="A junction run by a fixed timer"></canvas><figcaption><output id="timer-wait" aria-live="off"></output>average wait, fixed timer</figcaption></figure>
+          <figure><canvas id="smart" role="img" aria-label="A junction that watches the queue"></canvas><figcaption><output id="smart-wait" aria-live="off"></output>average wait, watching the queue</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section class="story">
+      <p>The full system spots vehicles with a camera and learns the timing by itself. In simulation it cut the rush-hour wait on the main road from 20.8 to 13.6 seconds.</p>
+      <p class="made">The demo above uses a simpler rule. Made with PyTorch, YOLOv8 and FastAPI.</p>
+      <a class="link" href="https://github.com/ThimuthEXE/AI-Traffic-Light-Management-System" target="_blank" rel="noopener">See the code</a>
+      <div class="shots" style="--both: 3.453">
+        <figure style="--r: 1.675">
+          <video src="../media/traffic-lights.mp4" poster="../media/traffic-lights.jpg" width="1280" height="764" muted loop playsinline preload="none" aria-label="The AI running four connected junctions in simulation"></video>
+          <figcaption>The AI running four junctions</figcaption>
+        </figure>
+        <figure style="--r: 1.778">
+          <video src="../media/traffic-junction.mp4" poster="../media/traffic-junction.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="The AI choosing which road gets the green light"></video>
+          <figcaption>Each decision, explained live</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <a class="next on-coral" href="astra.html"><img src="../art/astra.svg" alt="" width="600" height="420">Next<strong>ASTRA-1</strong></a>
+  <footer id="contact">
+    <h2>Teach me<br>something.</h2>
+    <nav aria-label="Contact">
+      <a class="link" href="mailto:thimuthexe@gmail.com">thimuthexe@gmail.com</a>
+      <a class="link" href="https://www.linkedin.com/in/thimuth-wettasinghe-766a882b0" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="link" href="https://github.com/ThimuthEXE" target="_blank" rel="noopener">GitHub</a>
+      <a class="link" href="https://www.behance.net/thimuthwettasi" target="_blank" rel="noopener">Behance</a>
+    </nav>
+  </footer>
+  <script src="projects.js"></script>
+  <script src="../pictures.js"></script>
+</body>
+</html>

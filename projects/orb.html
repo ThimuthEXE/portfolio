@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project ORB | Thimuth Wettasinghe</title>
+  <meta name="description" content="An offline AI companion that weighs what it hears by who said it.">
+  <meta name="theme-color" content="#10231c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Project ORB | Thimuth Wettasinghe">
+  <meta property="og:description" content="An offline AI companion that weighs what it hears by who said it.">
+  <meta property="og:url" content="https://thimuthexe.github.io/portfolio/projects/orb.html">
+  <meta property="og:image" content="https://thimuthexe.github.io/portfolio/art/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../art/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body data-demo="trust">
+  <main>
+    <section class="top on-ink">
+      <header><a class="link" href="../index.html">Thimuth</a><a class="link" href="../index.html#work">Selected work</a></header>
+      <div class="split">
+        <div>
+          <h1>Who told you that?</h1>
+          <p class="lead">Project ORB believes people differently. Pick who's talking.</p>
+          <div class="row" role="group" aria-label="Who is talking">
+            <button class="btn" type="button" data-trust="0.95" aria-pressed="false">Parent</button>
+            <button class="btn" type="button" data-trust="0.85" aria-pressed="true">Teacher</button>
+            <button class="btn" type="button" data-trust="0.55" aria-pressed="false">Friend</button>
+            <button class="btn" type="button" data-trust="0.2" aria-pressed="false">Stranger</button>
+          </div>
+          <p class="big" aria-live="polite"><span id="percent">85%</span> <small>trusted</small></p>
+        </div>
+        <svg id="trust" viewBox="0 0 600 600" role="img" aria-label="A disc of dots that fills up as trust rises"></svg>
+      </div>
+    </section>
+    <section class="story">
+      <p>ORB lives on your computer and never needs the cloud. It remembers what it learns, and links ideas together while you're away.</p>
+      <p class="made">Made with Python, NetworkX and SQLite.</p>
+      <div class="shots" style="--both: 3.74">
+        <figure style="--r: 1.87">
+          <video src="../media/orb.mp4" poster="../media/orb.jpg" width="1036" height="554" muted loop playsinline preload="none" aria-label="ORB's memory shown as a moving map of linked ideas"></video>
+          <figcaption>ORB's memory map, with example facts</figcaption>
+        </figure>
+        <figure style="--r: 1.87">
+          <img src="../media/orb-memory.jpg" width="1036" height="554" loading="lazy" alt="ORB explaining what it knows about neural networks">
+          <figcaption>Open any idea to see what ORB believes</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <a class="next on-white" href="traffic-lights.html"><img src="../art/traffic-lights.svg" alt="" width="600" height="420">Next<strong>AI traffic lights</strong></a>
+  <footer id="contact">
+    <h2>Teach me<br>something.</h2>
+    <nav aria-label="Contact">
+      <a class="link" href="mailto:thimuthexe@gmail.com">thimuthexe@gmail.com</a>
+      <a class="link" href="https://www.linkedin.com/in/thimuth-wettasinghe-766a882b0" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="link" href="https://github.com/ThimuthEXE" target="_blank" rel="noopener">GitHub</a>
+      <a class="link" href="https://www.behance.net/thimuthwettasi" target="_blank" rel="noopener">Behance</a>
+    </nav>
+  </footer>
+  <script src="projects.js"></script>
+  <script src="../pictures.js"></script>
+</body>
+</html>

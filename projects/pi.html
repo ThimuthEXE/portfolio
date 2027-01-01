@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Words in pi | Thimuth Wettasinghe</title>
+  <meta name="description" content="Search for a word hidden in the digits of pi.">
+  <meta name="theme-color" content="#10231c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Words in pi | Thimuth Wettasinghe">
+  <meta property="og:description" content="Search for a word hidden in the digits of pi.">
+  <meta property="og:url" content="https://thimuthexe.github.io/portfolio/projects/pi.html">
+  <meta property="og:image" content="https://thimuthexe.github.io/portfolio/art/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../art/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body data-demo="search">
+  <main>
+    <section class="top on-mint">
+      <header><a class="link" href="../index.html">Thimuth</a><a class="link" href="../index.html#work">Selected work</a></header>
+      <div class="split">
+        <div>
+          <h1>Is your word in pi?</h1>
+          <p class="lead">Write pi with letters as well as numbers, and words start to appear.</p>
+          <form class="search" id="search">
+            <input id="word" type="text" aria-label="Word to find" value="cat" maxlength="12" autocomplete="off" spellcheck="false">
+            <button class="btn" type="submit">Find it</button>
+          </form>
+          <p class="status" id="status" aria-live="polite"></p>
+        </div>
+        <div class="digits" id="digits" aria-hidden="true"></div>
+      </div>
+    </section>
+    <section class="story">
+      <p>This page searches 200,000 digits. My full project goes through 500 million, looking for words that sit side by side. It found "run now".</p>
+      <p class="made">Made with Python, y-cruncher and SQLite.</p>
+      <div class="shots" style="--both: 3.632">
+        <figure style="--r: 1.459">
+          <img src="../media/pi-phrases.jpg" width="1084" height="743" loading="lazy" alt="Phrases found in pi, such as run now, with their positions">
+          <figcaption>Real phrases, and where they sit in pi</figcaption>
+        </figure>
+        <figure style="--r: 2.173">
+          <img src="../media/pi-matrix.jpg" width="1080" height="497" loading="lazy" alt="Digits of pi with the hidden words highlighted">
+          <figcaption>Words lighting up in the digits</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <a class="next on-ink" href="orb.html"><img src="../art/orb.svg" alt="" width="600" height="420">Next<strong>Project ORB</strong></a>
+  <footer id="contact">
+    <h2>Teach me<br>something.</h2>
+    <nav aria-label="Contact">
+      <a class="link" href="mailto:thimuthexe@gmail.com">thimuthexe@gmail.com</a>
+      <a class="link" href="https://www.linkedin.com/in/thimuth-wettasinghe-766a882b0" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="link" href="https://github.com/ThimuthEXE" target="_blank" rel="noopener">GitHub</a>
+      <a class="link" href="https://www.behance.net/thimuthwettasi" target="_blank" rel="noopener">Behance</a>
+    </nav>
+  </footer>
+  <script src="pi-digits.js"></script>
+  <script src="projects.js"></script>
+  <script src="../pictures.js"></script>
+</body>
+</html>
